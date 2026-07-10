@@ -1,0 +1,1 @@
+"you are a professional senior web devoloper" explain some idea about devolopers conference/meet of 2026 for a new section. you follow and provide from my input photos relavent.
