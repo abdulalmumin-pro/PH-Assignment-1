@@ -49,7 +49,8 @@ nav {
   align-items: center;
   width: 100%;
   height: 100vh;
-  background-image: url(./assets/banner.jpg);
+  background-image: 
+  linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(./assets/banner.jpg);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -268,6 +269,9 @@ nav {
   text-align: center;
   margin-bottom: 10px;
 }
+.connections .connections-title h1 span{
+  color: rgb(80, 80, 253);
+}
 .connections .connections-title p {
   font-size: 14px;
   line-height: 20px;
@@ -311,38 +315,38 @@ nav {
 }
 /* from-left */
 .connect-details {
- flex: 1;
- margin-top: 7rem;
- margin-left: 2rem;
+  flex: 1;
+  margin-top: 7rem;
+  margin-left: 2rem;
 }
-.connect-details h2{
-    font-size: 1.5rem;
-    letter-spacing: 2px;
-    margin-bottom: 1rem;
+.connect-details h2 {
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+  margin-bottom: 1rem;
 }
-.connect-details p{
-    font-size: 14px;
-    color: #272727;
-    margin-bottom: 1rem;
+.connect-details p {
+  font-size: 14px;
+  color: #272727;
+  margin-bottom: 1rem;
 }
-.icon{
-    display: flex;
-    gap: 1.5rem;
+.icon {
+  display: flex;
+  gap: 1.5rem;
 }
-.icon i{
-    background-color: #acaaaa30;
-    padding: 10px;
-    border-radius: 50%;
-    object-fit: cover;
-    cursor: pointer;
-    transition: all 0.5s ease;
+.icon i {
+  background-color: #acaaaa30;
+  padding: 10px;
+  border-radius: 50%;
+  object-fit: cover;
+  cursor: pointer;
+  transition: all 0.5s ease;
 }
-.icon i:hover{
-    transform: translateY(-5px);
+.icon i:hover {
+  transform: translateY(-5px);
 }
 /* form-right */
 .connect-form {
- flex: 1;
+  flex: 1;
 }
 .connect-form h2 {
   font-size: 1.5rem;
@@ -365,8 +369,8 @@ nav {
   padding: 10px 15px;
   resize: none;
 }
-.connect-form .form-area .input-place:hover{
-    border: 1px solid rgb(80, 80, 253);
+.connect-form .form-area .input-place:hover {
+  border: 1px solid rgb(80, 80, 253);
 }
 .connect-form .form-area .form-btn {
   margin-top: 1rem;
@@ -381,6 +385,50 @@ nav {
   cursor: pointer;
   transition: all 0.5s ease;
 }
-.connect-form .form-area .form-btn:hover{
-    background-color: rgba(20, 20, 244, 0.594);
+.connect-form .form-area .form-btn:hover {
+  background-color: rgba(20, 20, 244, 0.594);
+}
+/* footer */
+footer {
+  margin-top: 6rem;
+  background-color: #0d0e2a;
+  color: #fff;
+  padding: 2rem 2rem 1.5rem 2rem;
+}
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  margin-bottom: 1rem;
+  padding: 0 4rem;
+}
+.footer-top .footer-icon {
+  display: flex;
+  gap: 3rem;
+  font-size: 1.5rem;
+}
+.footer-top .footer-icon i {
+  color: #000;
+  background-color: #c4c4c4;
+  padding: 5px;
+  border: none;
+  border-radius: 10px;
+  transition: all 0.5s ease;
+}
+.footer-top .footer-icon i:hover{
+  transform: translateY(-5px);
+}
+.hr2{
+  border: 1px solid #797878;
+  margin: 0 4rem;
+}
+.footer-down{
+  display: flex;
+  justify-content: space-between;
+  padding: 0 4rem;
+  margin-top: 1.5rem;
+  color: #8b8a8a;
+}
+.footer-down span{
+  margin-left: 20px;
 }
